@@ -17,7 +17,7 @@
         "links_shop_info": {
           "type": "text",
           "settings": {
-            "text": "<p><a href=\"/pages/size-guide\">Size Guide</a></p><p><a href=\"/pages/shipping-returns\">Shipping &amp; Returns</a></p><p><a href=\"/pages/return-request\">Return Request</a></p><p><a href=\"/pages/contact\">Contact</a></p>",
+            "text": "<p><a href=\"/pages/size-guide\">Size Guide</a></p><p><a href=\"/pages/shipping-returns\">Shipping &amp; Returns</a></p><p><a href=\"/pages/return-request\">Return Request</a></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -63,7 +63,7 @@
         "links_pages": {
           "type": "text",
           "settings": {
-            "text": "<p><a href=\"/pages/about\">About</a></p><p><a href=\"/blogs/journal\">Journal</a></p>",
+            "text": "<p><a href=\"/pages/about\">About</a></p><p><a href=\"/pages/contact\">Contact</a></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
