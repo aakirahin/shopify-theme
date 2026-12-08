@@ -2,6 +2,18 @@
    Six of Swords — brand layer
    Ink-and-paper, quiet, letterspaced. Sits on top of Horizon.
    Palette: #f3f0ea paper / #1a1916 ink / #5b574e taupe / #dcd7cb hairline
+
+   TYPE SCALE — seven steps, one job each. Nothing below 12px.
+     48px  display            404 only
+     40px  page title         every page heading (H2 preset)
+     32px  product title      (H3 preset)
+     24px  statement          lead lines, prelaunch strapline, Journal
+                              subtitle, empty states, form confirmations
+     14px  body / interface   running copy, nav, footer links, inputs
+     13px  supporting text    footer newsletter + email fields
+     12px  label              eyebrows, section labels, buttons,
+                              copyright, policy subheads (uppercase,
+                              0.14em tracking)
    ------------------------------------------------------------ */
 
 /* --- Wordmark: Fraunces Regular, uppercase, generously letterspaced --- */
@@ -255,7 +267,7 @@ header-component:has(:is(.menu-list__link, .header-actions__action):hover)
 .footer-utilities__text {
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 
 .footer-utilities__text a {
@@ -359,7 +371,7 @@ input[type='text'] {
 .password-footer .password-footer__admin-link a,
 .password-footer p,
 .password-footer button {
-  font-size: 0.8125rem !important;
+  font-size: 0.75rem !important;
   color: #5b574e !important;
 }
 
@@ -446,7 +458,7 @@ div:has(> .return-form) {
 .contact-form__error {
   font-family: var(--font-heading--family);
   font-style: italic;
-  font-size: 1.125rem;
+  font-size: 1.5rem;
 }
 
 /* --- Policy content (Shipping & Returns) — structured like the Policy mockup:
@@ -465,7 +477,7 @@ div:has(> .return-form) {
 .policy-content p > strong:only-child {
   display: block;
   font-family: var(--font-body--family);
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.14em;
@@ -495,6 +507,6 @@ article .rte h6 {
   letter-spacing: 0.14em;
   font-family: var(--font-body--family);
   font-weight: 500;
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
 }
 
