@@ -111,10 +111,10 @@
           {%- endcomment -%}
           {% if linklist.links.size <= 1 %}
             {% liquid
-              assign sos_titles = 'Shop,About,Journal,Contact' | split: ','
-              assign sos_urls = '/collections/all,/pages/about,/blogs/journal,/pages/contact' | split: ','
+              assign sos_titles = 'Shop,About,Contact' | split: ','
+              assign sos_urls = '/collections/all,/pages/about,/pages/contact' | split: ','
             %}
-            {% for i in (0..3) %}
+            {% for i in (0..2) %}
               <li
                 style="--menu-drawer-animation-index: {{ forloop.index }};"
                 class="{%- if block_settings.drawer_accordion -%}menu-drawer__list-item--deep{%- else -%}menu-drawer__list-item--flat{%- endif -%}{% if block_settings.drawer_dividers %} menu-drawer__list-item--divider{% endif %}"

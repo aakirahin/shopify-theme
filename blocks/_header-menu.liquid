@@ -45,8 +45,8 @@
             role="list"
           >
             {% liquid
-              assign sos_titles = 'Shop,About,Journal,Contact' | split: ','
-              assign sos_urls = '/collections/all,/pages/about,/blogs/journal,/pages/contact' | split: ','
+              assign sos_titles = 'Shop,About,Contact' | split: ','
+              assign sos_urls = '/collections/all,/pages/about,/pages/contact' | split: ','
             %}
             {% if block_settings.menu.links.size > 1 %}
               {% for link in block_settings.menu.links %}
@@ -64,7 +64,7 @@
                 </li>
               {% endfor %}
             {% else %}
-              {% for i in (0..3) %}
+              {% for i in (0..2) %}
                 <li>
                   <a
                     href="{{ sos_urls[i] }}"
@@ -111,11 +111,11 @@
 
     {% capture children %}
       {% liquid
-        assign sos_titles = 'Shop,About,Journal,Contact' | split: ','
-        assign sos_urls = '/collections/all,/pages/about,/blogs/journal,/pages/contact' | split: ','
+        assign sos_titles = 'Shop,About,Contact' | split: ','
+        assign sos_urls = '/collections/all,/pages/about,/pages/contact' | split: ','
       %}
       {% unless block_settings.menu.links.size > 1 %}
-        {% for i in (0..3) %}
+        {% for i in (0..2) %}
           <li
             role="presentation"
             class="menu-list__list-item"
