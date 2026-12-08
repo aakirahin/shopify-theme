@@ -14,8 +14,13 @@
       "name": "t:names.hero",
       "settings": {
         "media_type_1": "image",
+        "image_1": "shopify://shop_images/Untitled-1.jpg",
+        "media_type_2": "image",
         "stack_media_on_mobile": false,
         "custom_mobile_media": false,
+        "media_type_1_mobile": "image",
+        "media_type_2_mobile": "image",
+        "link": "",
         "open_in_new_tab": false,
         "content_direction": "column",
         "vertical_on_mobile": true,
@@ -27,12 +32,14 @@
         "gap": 0,
         "section_width": "full-width",
         "section_height": "full-screen",
+        "section_height_custom": 50,
         "background_color": "{{ settings.color_palette.background }}",
         "toggle_overlay": false,
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
         "blurred_reflection": false,
+        "reflection_opacity": 75,
         "padding-block-start": 0,
         "padding-block-end": 0
       }
