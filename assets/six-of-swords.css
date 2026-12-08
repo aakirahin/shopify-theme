@@ -121,6 +121,47 @@ header-component .header__columns {
    it reserves an extra strip the full-bleed hero can't cover.) */
 html {
   overflow-y: scroll;
+
+  /* Firefox: thin track, no background. Rounded ends are WebKit-only. */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(26, 25, 22, 0.55) transparent;
+}
+
+/* --- Scrollbar: a thin rounded line, no track ---
+   Colour is set per page rather than per pixel: a native scrollbar cannot
+   invert against whatever happens to be scrolling behind it, so pages that
+   lead with a light background get an ink thumb and the image-led landing
+   page gets a light one. */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(26, 25, 22, 0.55);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(26, 25, 22, 0.85);
+}
+
+/* Landing page: full-bleed hero, so the thumb goes light. */
+html:has(body.template-index) {
+  scrollbar-color: rgba(255, 255, 255, 0.75) transparent;
+}
+
+html:has(body.template-index)::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
+html:has(body.template-index)::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 1);
 }
 
 /* --- Hairlines stay quiet greige, never solid black --- */
