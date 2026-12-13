@@ -42,7 +42,7 @@
         "links_social": {
           "type": "text",
           "settings": {
-            "text": "<p><a href=\"https://www.instagram.com/sixofswordslondon\">Instagram</a></p><p><a href=\"https://www.tiktok.com/@sixofswordslondon\">TikTok</a></p><!-- Restore once the Pinterest account exists: <p><a href=\"https://www.pinterest.com/\">Pinterest</a></p> -->",
+            "text": "<p><a href=\"https://www.instagram.com/sixofswordslondon\">Instagram</a></p><p><a href=\"https://www.tiktok.com/@sixofswordslondon\">TikTok</a></p><p><a href=\"https://uk.pinterest.com/sixofswordslondon/\">Pinterest</a></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
