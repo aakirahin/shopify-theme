@@ -13,7 +13,7 @@
     "logo_inverse": "shopify://shop_images/SIX_OF_SWORDS_d8f79a66-f587-4ba6-b143-f1e99e74f722.svg",
     "logo_height": 12,
     "logo_height_mobile": 28,
-    "favicon": "shopify://shop_images/S.svg",
+    "favicon": "shopify://shop_images/S_1.svg",
     "page_text_color": "{{ settings.color_palette.foreground }}",
     "type_body_font": "inter_n4",
     "type_subheading_font": "inter_n5",
