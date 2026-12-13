@@ -409,8 +409,8 @@ input[type='text'] {
 }
 
 /* --- Email signup confirmation ---
-   Reads as a quiet continuation of the field: same family, size and colour as
-   the placeholder (the theme's own placeholder expression), with air between it
+   Reads as a quiet continuation of the field: same family and size as the
+   placeholder, in a near-white that holds against the hero, with air between it
    and the input rather than sitting tight under the rule. */
 .email-signup__message {
   margin-block-start: 1rem;
@@ -420,7 +420,7 @@ input[type='text'] {
 .email-signup__message-text {
   font-family: var(--font-body--family);
   font-weight: 400;
-  color: rgb(var(--color-input-text-rgb) / var(--opacity-70));
+  color: #ededed;
 }
 
 .email-signup__message .icon-success {
