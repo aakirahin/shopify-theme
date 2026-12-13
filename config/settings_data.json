@@ -10,6 +10,7 @@
 {
   "current": {
     "logo": "shopify://shop_images/SIX_OF_SWORDS_1.svg",
+    "logo_inverse": "shopify://shop_images/SIX_OF_SWORDS_d8f79a66-f587-4ba6-b143-f1e99e74f722.svg",
     "logo_height": 12,
     "logo_height_mobile": 28,
     "page_text_color": "{{ settings.color_palette.foreground }}",
