@@ -25,6 +25,14 @@
     </div>
   {% endif %}
   {%- form 'customer', class: 'email-signup__form spacing-style' %}
+    {% comment %}
+      Tags the new customer so signups can be told apart later (prelaunch vs
+      footer, say). Purely for segmentation — the customer form sets marketing
+      consent on its own, with or without this field.
+    {% endcomment %}
+    {%- assign signup_tags = block_settings.signup_tags | default: 'newsletter' -%}
+    <input type="hidden" name="contact[tags]" value="{{ signup_tags | escape }}">
+
     {% comment %} --- Input group classes --- {% endcomment %}
     {%- liquid
       assign input_group_classes = 'email-signup__input-group'
@@ -563,6 +571,13 @@
       "type": "text",
       "id": "custom_placeholder",
       "label": "Custom placeholder"
+    },
+    {
+      "type": "text",
+      "id": "signup_tags",
+      "label": "Subscriber tags",
+      "default": "newsletter",
+      "info": "Comma-separated tags added to customers who sign up here. Use a second tag such as prelaunch to tell this form's signups apart later."
     },
     {
       "type": "color",
