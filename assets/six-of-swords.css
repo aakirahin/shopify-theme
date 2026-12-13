@@ -403,8 +403,28 @@ input[type='text'] {
 /* Prelaunch email field matches the footer signup's size */
 .password-main-content .email-signup__input,
 .password-main-content .email-signup__input::placeholder,
-.password-main-content .email-signup__button {
+.password-main-content .email-signup__button,
+.password-main-content .email-signup__message-text {
   font-size: 0.8125rem;
+}
+
+/* --- Email signup confirmation ---
+   Reads as a quiet continuation of the field: same family, size and colour as
+   the placeholder (the theme's own placeholder expression), with air between it
+   and the input rather than sitting tight under the rule. */
+.email-signup__message {
+  margin-block-start: 1rem;
+  gap: 0.5rem;
+}
+
+.email-signup__message-text {
+  font-family: var(--font-body--family);
+  font-weight: 400;
+  color: rgb(var(--color-input-text-rgb) / var(--opacity-70));
+}
+
+.email-signup__message .icon-success {
+  color: #80cb80;
 }
 
 /* The hero sits behind these links, so they read light like the rest of the
