@@ -42,7 +42,7 @@
         "links_social": {
           "type": "text",
           "settings": {
-            "text": "<p><a href=\"https://www.instagram.com/\">Instagram</a></p><p><a href=\"https://www.tiktok.com/\">TikTok</a></p><p><a href=\"https://www.pinterest.com/\">Pinterest</a></p>",
+            "text": "<p><a href=\"https://www.instagram.com/sixofswordslondon\">Instagram</a></p><p><a href=\"https://www.tiktok.com/@sixofswordslondon\">TikTok</a></p><p><a href=\"https://www.pinterest.com/\">Pinterest</a></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
